@@ -196,28 +196,179 @@ a:focus-visible {
   font-weight: 700;
 }
 
-.apps-grid {
-  margin-top: 1rem;
+.apps-panel {
+  padding: clamp(1.3rem, 3vw, 2rem);
+}
+
+.apps-panel > h2 {
+  margin-bottom: 0.35rem;
+  font-size: clamp(1.55rem, 3vw, 2rem);
+  line-height: 1.25;
+}
+
+.apps-panel > p {
+  margin-top: 0;
+}
+
+.app-feature {
+  --app-ink: #254c3b;
+  --app-tint: #d3e4d7;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1rem, 3vw, 2rem);
+  margin-top: 1.25rem;
+  padding: clamp(1rem, 3vw, 1.75rem);
+  border: 1px solid #c8dacd;
+  border-radius: 16px;
+  background: #eaf2eb;
+}
+
+.app-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.app-heading h3 {
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.25;
+}
+
+.app-feature h3 {
+  color: var(--app-ink);
+  font-size: clamp(1.55rem, 3vw, 2rem);
+}
+
+.app-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 2.75rem;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 11px;
+  color: var(--app-ink);
+  background: var(--app-tint);
+  font-family: "Noto Serif SC", serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.app-feature p {
+  margin: 0.75rem 0 1rem;
+  color: #355144;
+}
+
+.app-feature-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+}
+
+.app-feature-actions .app-link {
+  min-height: 2.75rem;
+  background: var(--app-ink);
+}
+
+.app-feature-actions .app-link:hover {
+  background: #173a2b;
+}
+
+.app-practice-preview {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(0.35rem, 1vw, 0.65rem);
+  width: 100%;
+  max-width: 22rem;
+  justify-self: center;
+  color: var(--app-ink);
+}
+
+.app-practice-preview span {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border: 1px solid #abc2b1;
+  border-radius: 6px;
+  background:
+    linear-gradient(#cfdfd2, #cfdfd2) center / 100% 1px no-repeat,
+    linear-gradient(#cfdfd2, #cfdfd2) center / 1px 100% no-repeat,
+    linear-gradient(45deg, transparent calc(50% - 0.5px), #e0ebe2 50%, transparent calc(50% + 0.5px)),
+    linear-gradient(-45deg, transparent calc(50% - 0.5px), #e0ebe2 50%, transparent calc(50% + 0.5px)),
+    #f9fcf8;
+  font-family: "Noto Serif SC", serif;
+  font-size: clamp(1.6rem, 5vw, 3.75rem);
+  line-height: 1;
+}
+
+.app-practice-preview span:nth-child(2) {
+  color: #a7bba9;
+}
+
+.apps-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.9rem;
+  margin-top: 0.9rem;
 }
 
 .app-card {
-  border: 1px solid rgba(194, 31, 48, 0.16);
-  background: var(--surface-strong);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1.125rem;
+  border: 1px solid #edd9d4;
   border-radius: 14px;
-  padding: 1rem;
+  background: #fffdfa;
 }
 
-.app-card h3 {
-  margin: 0 0 0.4rem;
-  font-size: 1.05rem;
+.app-card-pinyin {
+  --app-ink: #824719;
+  --app-tint: #f9e6cd;
+}
+
+.app-card-vocabulary {
+  --app-ink: #972b4b;
+  --app-tint: #f9dfe6;
+}
+
+.app-card-grammar {
+  --app-ink: #4c4380;
+  --app-tint: #e9e3f7;
+}
+
+.app-card-reading {
+  --app-ink: #24566f;
+  --app-tint: #dfedf2;
 }
 
 .app-card p {
-  margin: 0 0 0.8rem;
-  font-size: 0.96rem;
+  margin: 0.65rem 0 0.4rem;
+}
+
+.app-card-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  color: var(--app-ink);
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-underline-offset: 0.22em;
+}
+
+.app-card > .app-card-link {
+  margin-top: auto;
+}
+
+.app-card-link:hover {
+  text-decoration-thickness: 2px;
+}
+
+.apps-panel a:focus-visible {
+  outline-color: var(--app-ink);
 }
 
 .app-link {
@@ -292,6 +443,7 @@ a:focus-visible {
 .mail-link {
   color: var(--accent-dark);
   font-weight: 700;
+  overflow-wrap: anywhere;
   text-decoration-thickness: 2px;
 }
 
@@ -599,6 +751,11 @@ a:focus-visible {
 
   .panel {
     padding: 1.2rem 1rem;
+  }
+
+  .app-feature,
+  .apps-grid {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 

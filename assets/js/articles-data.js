@@ -1,5 +1,77 @@
 window.ARTICLES_INDEX = [
   {
+    "slug": "how-to-use-write-hanzi",
+    "title": "How to Practise Chinese Handwriting with Write Hanzi",
+    "date": "2026-12-11",
+    "summary": "Use Hanzi Notebook to follow stroke order, write simplified Chinese characters by hand, and practise HSK sentences from memory.",
+    "tags": [
+      "Handwriting",
+      "Characters",
+      "HSK"
+    ],
+    "file": "content/articles/how-to-use-write-hanzi.html",
+    "content": `
+<p>
+  Start with a character you already recognise, such as <span lang="zh-Hans">你</span> (<em>nǐ</em>, “you”).
+  In Write Hanzi, called <strong>Hanzi Notebook</strong> on screen, you can watch how it is written, copy it
+  into a practice square, then try it from memory. <a href="https://hanzi.chinesewithbaiba.eu/">Open Write Hanzi</a>.
+</p>
+
+<h2>Choose a character from your lesson</h2>
+<p>
+  In <strong>All characters</strong>, choose an HSK level from 1 to 5 or select <strong>All</strong> to search
+  across levels. Search by character, pinyin, or English meaning. Select a result to see its pinyin and an
+  example word. For <span lang="zh-Hans">你</span>, select <strong>HSK 1</strong> and search for the character
+  or <em>nǐ</em>.
+</p>
+
+<h2>Watch the strokes, then write on your own</h2>
+<ol>
+  <li>Turn on <strong>Stroke guide</strong> to see how the strokes are drawn. Use <strong>Replay strokes</strong>
+    and pay attention to where each stroke starts and which direction it goes.</li>
+  <li>Keep <strong>Show reference</strong> on while you write a few copies. Use the lines in each square to see
+    how much space each part of the character takes. <strong>Writing boxes</strong> lets you choose 10 or 20 squares.</li>
+  <li>Turn off <strong>Show reference</strong> and try a fresh square from memory. Switch the reference back on
+    and compare the shape, spacing, and length of your strokes. The counter shows how many squares contain writing.
+  </li>
+</ol>
+<p>
+  Under <strong>Write with</strong>, choose <strong>Stylus</strong> to write with a pen or mouse, or
+  <strong>Finger</strong> for larger squares and touch input. <strong>Full screen</strong> gives the notebook more
+  room and switches to Stylus mode. Use <strong>Undo stroke</strong> to remove the last stroke in the selected square.
+  <strong>Clear page</strong> asks before erasing the visible squares for the current exercise.
+</p>
+
+<h2>Review characters you can write from memory</h2>
+<p>
+  When you can recall a character without the model, select <strong>Mark as learned</strong>. Open
+  <strong>Review learned</strong> in a later session and write it once before you check the reference.
+  If it still needs practice, use <strong>Mark as learning</strong> to take it out of the learned list.
+  Your writing and learned characters are saved in the browser you used. Clearing that browser's site data
+  removes them.
+</p>
+
+<h2>Write an HSK sentence from memory</h2>
+<p>
+  Open <strong>Sentences</strong> and choose an HSK 1–3 prompt. Read the English meaning and pinyin, then write
+  one character in each square. Skip punctuation. For example, the HSK 1 prompt <em>Wǒ xǐhuan chī píngguǒ.</em>
+  (“I like eating apples.”) takes six squares for <span lang="zh-Hans">我喜欢吃苹果</span>.
+</p>
+<p>
+  Select <strong>Reveal answer</strong> after you finish. Compare each square with the answer and check the order
+  of the characters. If one character held you up, find it in <strong>All characters</strong> and practise it on its
+  own. The notebook saves your sentence writing separately from your character practice.
+</p>
+
+<h2>Try a five-minute routine</h2>
+<p>
+  Spend one minute replaying the strokes of a character from your lesson, two minutes writing it with the
+  reference, and one minute writing it from memory. In the last minute, revisit a character you marked as learned
+  or start a short sentence with characters you know. <a href="https://hanzi.chinesewithbaiba.eu/">Open the notebook</a>.
+</p>
+`
+  },
+  {
     "slug": "learn-chinese-effectively-stay-motivated",
     "title": "How to Learn Chinese Effectively and Stay Motivated at Any Age",
     "date": "2026-11-15",
